@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // syntax
+    /* 
+    const arrowFunction = () => 
+     {
+      console.log('hello');
+     }
+   */
+
+   const eatFood = (time) => {
+    if(time==='morning'){
+      console.log('Time to breakfast.');
+    }
+    else if(time==='miday'){
+      console.log('Time to lunch.');
+    }
+    else{
+      console.log('Time to Dinner.');
+    }
+
+  }
+  eatFood('morning');
+  eatFood('miday');
+  eatFood('afternoon');
+
+
+  const student = (name,department,Id)=>{
+    console.log(`your name is ${name}`);
+    console.log(`your dapartment is ${department}`);
+    console.log(`your Id is ${Id}`)
+    }
+ 
+
+    student('hailush','IT',188239);
+
+    //we can omit the parentheses when we have only one paramater only
+    const oneParam = param => {
+      console.log(param + 1);
+    };
+
+    oneParam(2);
+    //we can also remove the curly braces when our function is one line code and we also remove the return statement
+
+    const oneLine = () => 2+5; 
+    
+    console.log(oneLine());
+  
+    const object2 = {
+      method: () => {
+
+      },
+      // here is the recommended  shorthand method of storing a method in an object.
+      method(){
+
+      }
+    };
+
+    
+    
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input onkeyup="updateText(event);" type="text" placeholder="Type  something">
+    <p class="textPage">Page text</p>
+
+    <script>
+       function updateText(event){
+            const textValue =  document.querySelector('input');
+            let updatingText = textValue.value;
+            document.querySelector('.textPage').innerHTML=updatingText;
+       }
+    </script>
+</body>
+</html>

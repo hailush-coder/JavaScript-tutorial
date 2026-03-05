@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    var a = [20,30,40];
+    document.write(a+ '<br>');
+     a.toString();
+    document.write(a +'<br>');
+    let b = Array.isArray(a);
+    document.write(b+ '<br>');
+
+    // fill method
+    const M = [23,45,4];
+    M.fill('Hello'); // this overrides the previous values
+    document.write(M+'<br>');
+    M.fill('90');
+    document.write(M+'<br>');
+
+    const N = [1,2,4,7,9,80];
+    document.write(N+'<br>');
+    let O = N.includes(50);
+    document.write(O +'<br>');
+
+    let students = new Array();
+    students[0]='hailush';
+    students[1]='mizen';
+    students[2]='jack';
+    document.write('<br>'+students+'<br>');
+
+    var name = 'Hailemariam Geb';
+    document.write(name.includes('Hail'));
+    document.write(name.search('G'));
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>objects</title>
+</head>
+<body>
+  
+        <h3>We will learn about objects and the built-in <li>JSON -buit in</li>
+        <li>LocalStorages</li></h3>
+        <h4> like: 
+            
+            <dt><b>JSON</b></dt>
+            <dd>*Accronym for JavaScript Object Notation</dd>
+            <dd>*Is a syntax</dd>
+            <dd>*Is a similar syntax to javascript object, <br>*but has less features like:<li>All properties and strings must use double quotes it doesn't support single qoutes</li>
+            <li>JSON does not support functions.</li></dd>
+            <p>Json is used when we send data between commputers because json is supported and used <br>    in most programming languages.It also used to store data.</p>
+            <p>But,javascript object only makes sense in javascript only.</p>
+            <h2>The built in Json converts javascript onject into Json</h2>
+        </h4>
+        <script>
+      /*        
+            const my_university = {name:'MIT', location:'Ethiopia',departments:6,my_department:'IT'}
+            //accessing object datas
+            console.log(my_university);
+            console.log(my_university.name);
+            console.log(my_university.location);
+
+            my_university.region='Tigray';
+            console.log(my_university.region);
+
+            my_university.fields=['IT','CS','EEE','BIOCH','ECE','MSE'];
+            console.log(my_university);
+            console.log(my_university.fields[0]);
+
+            // we can also delete the properties from objects in this way
+            delete my_university.location;
+            console.log(my_university);
+            console.log(typeof my_university);
+
+            const product={
+                name:'t-shirt',
+                price:900,
+                color:'blue',
+                fun:function(){
+                    console.log('Function inside object');// function inside an object is called a method.
+                },
+                rating:{  // this is another object inside an object;
+                    stars:4.5,
+                    count:87,
+                }
+            }
+
+            console.log(product);
+            console.log(product.name); //this is the dot notation accessing
+            console.log(product['name']); // this is the Bracket notation accessing
+            product.fun();
+            console.log(product.rating.count);
+            console.log(typeof console.log);
+
+            console.log(product);
+            //below the JSON converts the javascript object into JSON
+        console.log(JSON.stringify(product)); // here the JSON object rejects the function in the product object because JSON doesn't support functions.
+            console.log(typeof JSON.stringify(product)); //returns string
+
+            //here also JSON to javascript object using JSON.parse();
+            const jsonstring=JSON.stringify(product);
+            console.log(JSON.parse(jsonstring));
+        
+     */
+    console.log('hello'.length);
+    console.log('hello'.toUpperCase());
+    
+    const object1 = {
+        message: 'hello'
+    };
+    const object2 = object1;
+    console.log(object2);
+    object1.message= 'Good job!';
+    console.log(object1);
+    console.log(object2);
+    </script>
+</body>
+</html>

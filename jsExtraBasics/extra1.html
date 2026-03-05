@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>javascript array opperation</title>
+
+</head>
+<body>
+  <p id="forEachKeyword"></p>
+  <script>
+     const fruits = ['Banana','Orange','Apple','Mango'];
+
+     let text = '<ul>';
+      fruits.forEach(myFunction);
+      text +='</ul>';
+
+     document.getElementById('forEachKeyword').innerHTML = text;
+
+     function myFunction(item){
+      text += '<li>' + item + '</li>';
+     }
+  </script>
+</body>
+</html>

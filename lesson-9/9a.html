@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DOM exercise</title>
+</head>
+<body>
+    <p>
+        <button>
+        9a
+        </button>
+        <button class="js-9b">
+            9b
+        </button>
+    </p>
+
+
+    <button class="heads" onclick="
+        document.querySelector('.display').innerHTML='You chose: Heads.'">Heads</button>
+    <button class="tails" onclick="
+        document.querySelector('.display').innerHTML='You  chose: Tails.'">Tails</button>
+
+    <p class="display"></p>
+    <script>
+
+       const buttonElement = document.querySelector('button');
+       console.log(buttonElement);
+       document.querySelector('.js-9b').innerHTML='9b done';
+    
+    </script>
+</body>
+</html>

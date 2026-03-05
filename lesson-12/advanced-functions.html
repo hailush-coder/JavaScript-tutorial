@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced functions </title>
+</head>
+<body>
+    <script>
+      /*
+
+      //functions are values
+      //functions can pass to another function as parameters
+
+      function greeting(name){
+        console.log(`Hello ${name}, how are you doing?`);
+      }
+      greeting('Hailush');
+
+      // we can also store a function in avariable as a value.
+      
+      const greet = function greeting(name){
+        console.log(`Wellcome ${name}, pleased to meet you.`);
+        console.log('have a sit please.')
+      }
+
+      greet('hailush');
+      console.log(typeof(greet));
+      
+      //anonymous function-A function with out defined name.
+       const student = function(name,age,department,year){
+
+          if(department==='IT'&& year >= 3 ){
+            console.log(`Hello ${name} you are almost enough to develop a software`);
+            console.log(`you have passed in to an interview, Good luck`);
+          }
+          if ( department !== 'IT' && year >= 3){
+            console.log(`Hello ${name} You are also eligible with extra 1 year experience experiment.`);
+          }
+        
+       }  
+
+       student('Hailush',24,'IT',3);
+       student('Nahom',26,'EEE',5);
+
+       // objects can contain a function;
+       const object1 = {
+        num: 2,
+        fun: function(name){
+          console.log(`hello ${name}`);
+        }
+       }
+
+       console.log(object1.fun('Hailele'));
+
+       // another a function parameter
+       function run(param){
+        param();
+       }
+       run(function(){
+        console.log('I am a function parameter.');
+       })
+       
+       */
+
+       //setTimeut()- a built in function that allows us to run a function in the future.
+       setTimeout(function(){
+        console.log('time out');
+       }, 3000);// this will run after 3000 milisecond==3 second.
+       console.log('next line');
+       console.log('then time out');// these two lines will run before the time out bcos it waits untill 3 sec reaches -this is called Asynchronous Code( a computer won't wait for a line to finish before going to the next line.)
+       // but Synchronous code on the other hand means will wait for one line to finish before going to the next line
+
+       setInterval(function(){
+        console.log('Interval');
+       },3000)
+       console.log('second Asynchronous function.');
+
+       // the ForEach function for looping through an array.
+       ['Make dinner',
+        'Wash dishes',
+        'watch youtube'
+       ].forEach(function(value,index){
+        console.log(value);
+       })
+       
+      //  const colors = ["red", "green", "blue"];
+
+      // colors.forEach((color) => {
+      // document.body.style.backgroundColor = color;
+      // });
+
+      const nums = [1,3,2,4,5,6];
+      nums.forEach((num)=>{
+        console.log(num);
+
+      })
+
+      const numbers = [1, 2, 3];
+
+      numbers.map(n => {
+      console.log(n * 2);
+      });
+
+    </script>
+</body>
+</html>

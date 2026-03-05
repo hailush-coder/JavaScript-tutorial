@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function reusing</title>
+</head>
+<body>
+    <script>
+            
+        function convertToFahrenheit(celsius){
+            let Fahrenheit = (celsius*9/5)+32; // or use return (celsius * 9/5) + 32; 
+            return Fahrenheit;
+        
+        }
+        console.log(convertToFahrenheit(25));
+
+
+        function convertToCelsius(Fahrenheit){
+            let Celsius = (Fahrenheit - 32)*5/9;
+            return Celsius;
+        }
+        console.log(convertToCelsius(86));
+
+
+        function convertTemperature(degrees, unit){
+            let result;
+            if(unit==='C'){
+                result = convertToFahrenheit(degrees);
+                console.log(`The Fahrenheit value of ${degrees}°C is ${result}°F`);
+            }
+            else if(unit==='F'){
+                result = convertToCelsius(degrees);
+                console.log(`The Celsius value of ${degrees}°F is ${result}°C`);
+            }
+            else {
+                console.log("Invalid unit! Use 'C' or 'F'.");
+            }
+        }
+        convertTemperature(25,'C');
+        convertTemperature(86,'F');
+        convertTemperature(-40,'C');
+        convertTemperature(37,'C')
+    </script>
+    
+</body>
+</html>

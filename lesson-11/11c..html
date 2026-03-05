@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js arrays</title>
+</head>
+<body>
+  <script>
+function arraySwap(array){
+  let swap;
+  swap = array[0];
+  array[0] = array[array.length - 1];
+  array[array.length - 1] = swap;
+  return array;
+}
+
+
+console.log(arraySwap([1,20,22,24,5]));
+  </script>  
+    
+</body>
+</html>

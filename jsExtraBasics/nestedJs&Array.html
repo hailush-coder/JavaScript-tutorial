@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Js Array& Objects</title>
+</head>
+<body>
+  <p id="nested"></p>
+  <script>
+    let x = '';
+    const myObj = {
+      name:'hailush',
+      age:24,
+      cars:[
+        {name:'Bmw',models:['4000','M800','RX']},
+        {name:'Tesla',models:['2000','s23','G8']},
+        {name:'Hilux', models:['300p','MoC','ToR16W']}
+      ]
+
+    }
+    for(let i in myObj.cars){
+      x +='<h2>'+
+        myObj.cars[i].name + "</h2>";
+    for (let j in myObj.cars[i].models){
+      x += 
+      myObj.cars[i].models[j] + "<br>";
+    }
+    }
+
+    document.getElementById('nested').innerHTML=x;
+
+  </script>
+</body>
+</html>

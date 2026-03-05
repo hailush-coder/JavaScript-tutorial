@@ -1,0 +1,16 @@
+    button {
+        font-weight: bold;
+        border: none;
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        color: white;
+        background-color: black;
+
+    }
+
+    .yellow-button {
+        background-color: orange;
+        color: white;
+
+    }

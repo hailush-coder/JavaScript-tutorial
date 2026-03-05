@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button  class="js-button">
+    Click
+  </button>
+  <script>
+    // one advantage of using addEventListener is we can add multiple values.
+
+  const eventListener = () =>{
+  console.log('Hailush');
+  }
+  const buttonElement = document.querySelector('.js-button');
+  buttonElement.addEventListener('click',() =>{ // here we add the event and function to happen
+    console.log('Hello!');
+  });
+
+  buttonElement.addEventListener('click',buttonElement
+  );
+
+  // we can also remove eventListener like following
+  buttonElement.removeEventListener('click', buttonElement)
+
+  </script>
+</body>
+</html>

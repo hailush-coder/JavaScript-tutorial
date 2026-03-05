@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>javascript basics</title>
+</head>
+<body>
+  <p id="sortedLists"></p>
+  <p id="unorderedList"></p>
+  <script>
+    const cars = ['BMW','Tesla','Toyota','Landscape','Highrough','Starbus'];
+    let text = '<ul>';
+    for(let i=0;i<=cars.length-1;i++){
+      text += '<li>'+ cars[i] + '</li>';
+    }
+    text += '</ul>';
+    document.getElementById('sortedLists').innerHTML = cars.sort()
+    document.getElementById('unorderedList').innerHTML = text;
+
+  </script>
+</body>
+</html>
